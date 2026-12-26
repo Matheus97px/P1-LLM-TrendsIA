@@ -4,5 +4,5 @@ Análise técnica sobre onde, como e sob quais condições a inteligência artif
 
 - **Autor:** Matheus Pereira Xavier
 - **Curso:** trendsIA (Instituto Hardware BR / Softex)
-- **Status:** Nível Básico (`p1-basico`)
+- **Status:** Nível Intermediário (p1-intermediario)
 - **Memorando técnico:** [MEMORANDO_TECNICO.md](./MEMORANDO_TECNICO.md)

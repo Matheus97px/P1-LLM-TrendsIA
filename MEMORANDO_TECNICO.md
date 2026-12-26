@@ -66,3 +66,5 @@ A instituição de ensino digital recebe milhares de mensagens mensais de estuda
 ## 4. Evolução por Nível
 
 - **Nível Básico (`p1-basico`):** Decomposição das 6 atividades do caso, análise aprofundada de 3 funcionalidades representativas e criação/teste inicial do Prompt Protótipo v1 com 3 exemplos fictícios.
+
+- **Nível Intermediário (p1-intermediario):** Criação dos prompts v2 (múltiplos assuntos em JSON) e v3 (regras de incerteza, recusa e revisão humana), definição de 6 critérios explícitos (CR1–CR6) e execução comparativa da bateria de 8 casos de teste fictícios em prompts_e_testes.md.
